@@ -1,0 +1,1002 @@
+{
+  "languages": [
+    { "code": "en", "name": "English", "nativeName": "English" },
+    { "code": "hi", "name": "Hindi", "nativeName": "हिन्दी" },
+    { "code": "bn", "name": "Bengali", "nativeName": "বাংলা" },
+    { "code": "te", "name": "Telugu", "nativeName": "తెలుగు" },
+    { "code": "mr", "name": "Marathi", "nativeName": "मराठी" },
+    { "code": "ta", "name": "Tamil", "nativeName": "தமிழ்" },
+    { "code": "gu", "name": "Gujarati", "nativeName": "ગુજરાતી" },
+    { "code": "kn", "name": "Kannada", "nativeName": "ಕನ್ನಡ" },
+    { "code": "ml", "name": "Malayalam", "nativeName": "മലയാളം" },
+    { "code": "pa", "name": "Punjabi", "nativeName": "ਪੰਜਾਬੀ" },
+    { "code": "or", "name": "Odia", "nativeName": "ଓଡ଼ିଆ" },
+    { "code": "as", "name": "Assamese", "nativeName": "অসমীয়া" },
+    { "code": "ur", "name": "Urdu", "nativeName": "اردو" }
+  ],
+  "translations": {
+    "en": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "जनसहायक",
+      "tagline": "Citizen Services Platform",
+      
+      "nav": {
+        "home": "Home",
+        "schemes": "Schemes",
+        "eligibility": "Eligibility",
+        "feedback": "Help & Feedback",
+        "login": "Login",
+        "logout": "Logout"
+      },
+      
+      "hero": {
+        "title": "Empowering Citizens, Enabling Progress",
+        "subtitle": "Your one-stop portal to discover, understand, and apply for government schemes across India.",
+        "exploreSchemes": "Explore Schemes",
+        "checkEligibility": "Check Eligibility",
+        "exploreByCategory": "Explore Schemes by Category",
+        "scrollToExplore": "Scroll to explore"
+      },
+      
+      "categories": {
+        "education": "Education",
+        "health": "Healthcare",
+        "agriculture": "Agriculture",
+        "business": "Business",
+        "housing": "Housing",
+        "skills": "Skills",
+        "women": "Women & Child",
+        "employment": "Employment"
+      },
+      
+      "categoryDescriptions": {
+        "education": "Scholarships & Learning",
+        "health": "Medical & Insurance",
+        "agriculture": "Farming & Rural",
+        "women": "Empowerment Programs",
+        "housing": "Affordable Homes",
+        "employment": "Jobs & Skills"
+      },
+      
+      "search": {
+        "title": "Find the Right Scheme for You",
+        "subtitle": "Search from 500+ government schemes across all categories",
+        "placeholder": "Search for schemes, benefits, eligibility...",
+        "button": "Search",
+        "browseByCategory": "Browse by Category"
+      },
+      
+      "featured": {
+        "title": "Popular Schemes",
+        "subtitle": "Most accessed government initiatives",
+        "viewAll": "View All",
+        "viewDetails": "View Details"
+      },
+      
+      "personalised": {
+        "badge": "Personalised for You",
+        "title": "Get Schemes Tailored to Your Profile",
+        "subtitle": "Answer a few simple questions about your age, income, occupation, and state. We'll instantly show you all the schemes you're eligible for.",
+        "button": "Check Your Eligibility Now"
+      },
+      
+      "footer": {
+        "description": "Empowering every Indian citizen to access government schemes and services with ease.",
+        "quickLinks": "Quick Links",
+        "allSchemes": "All Schemes",
+        "checkEligibility": "Check Eligibility",
+        "applyOnline": "Apply Online",
+        "trackApplication": "Track Application",
+        "faqs": "FAQs",
+        "helpdesk": "Helpdesk",
+        "tollFree": "1800-XXX-XXXX (Toll Free)",
+        "email": "help@jansahayak.in",
+        "address": "Team JANSAHAYAK, India",
+        "feedback": "Feedback",
+        "yourEmail": "Your email",
+        "followUs": "Follow Us",
+        "copyright": "© 2024 JANSAHAYAK. A Hackathon Project for Citizen Empowerment.",
+        "privacyPolicy": "Privacy Policy",
+        "termsOfService": "Terms of Service",
+        "accessibility": "Accessibility"
+      },
+      
+      "schemes": {
+        "pageTitle": "Browse Government Schemes",
+        "searchPlaceholder": "Search schemes...",
+        "all": "All",
+        "benefits": "Benefits",
+        "noSchemesFound": "No schemes found",
+        "tryAdjusting": "Try adjusting your search or filters"
+      },
+      
+      "schemeDetails": {
+        "backToSchemes": "Back to all schemes",
+        "applyNow": "Apply Now",
+        "overview": "Overview",
+        "benefits": "Benefits",
+        "eligibility": "Eligibility",
+        "documentsRequired": "Documents Required",
+        "howToApply": "How to Apply",
+        "proceedToApply": "Proceed to Apply",
+        "schemeNotFound": "Scheme not found"
+      },
+      
+      "eligibility": {
+        "pageTitle": "Check Your Eligibility",
+        "pageSubtitle": "Answer a few questions to find schemes tailored for you.",
+        "basicDetails": "Basic Details",
+        "age": "Age",
+        "enterAge": "Enter your age",
+        "gender": "Gender",
+        "selectGender": "Select Gender",
+        "male": "Male",
+        "female": "Female",
+        "other": "Other",
+        "economicStatus": "Economic Status",
+        "annualIncome": "Annual Family Income",
+        "selectIncome": "Select Income Range",
+        "below2_5Lakh": "Below ₹2.5 Lakh",
+        "2_5To8Lakh": "₹2.5 Lakh - ₹8 Lakh",
+        "above8Lakh": "Above ₹8 Lakh",
+        "socialCategory": "Social Category",
+        "selectCategory": "Select Category",
+        "general": "General",
+        "obc": "OBC",
+        "sc": "SC",
+        "st": "ST",
+        "occupationMore": "Occupation & More",
+        "occupation": "Occupation",
+        "selectOccupation": "Select Occupation",
+        "student": "Student",
+        "farmer": "Farmer",
+        "unemployed": "Unemployed",
+        "employedPrivate": "Employed (Private)",
+        "govtEmployee": "Government Employee",
+        "selfEmployed": "Self Employed",
+        "disclaimer": "By clicking \"Find Schemes\", you agree that the information provided is accurate for estimation purposes.",
+        "back": "Back",
+        "next": "Next",
+        "findSchemes": "Find Eligible Schemes"
+      },
+      
+      "login": {
+        "welcomeBack": "Welcome Back",
+        "createAccount": "Create Account",
+        "accessSchemes": "Access schemes tailored just for you",
+        "fullName": "Full Name",
+        "mobileNumber": "Mobile Number",
+        "password": "Password",
+        "loginButton": "Login",
+        "registerButton": "Register",
+        "alreadyHaveAccount": "Already have an account? Login",
+        "newToJansahayak": "New to JANSAHAYAK? Register"
+      },
+      
+      "footerComponent": {
+        "description": "Simplifying access to government services for every citizen. Empowering India, one scheme at a time.",
+        "quickLinks": "Quick Links",
+        "home": "Home",
+        "browseSchemes": "Browse Schemes",
+        "checkEligibility": "Check Eligibility",
+        "contactUs": "Contact Us",
+        "contactSupport": "Contact Support",
+        "tollFree": "1800-XXX-XXXX (Toll Free)",
+        "timing": "Mon - Sat: 9:00 AM - 6:00 PM",
+        "holidays": "Govt Holidays: Closed",
+        "feedback": "Feedback",
+        "emailPlaceholder": "Your Email (Optional)",
+        "suggestionPlaceholder": "Your suggestion...",
+        "thanksFeedback": "Thanks for your feedback!",
+        "copyright": "© 2024 JANSAHAYAK. A Hackathon Project for Citizen Empowerment."
+      }
+    },
+    
+    "hi": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "जनसहायक",
+      "tagline": "नागरिक सेवा मंच",
+      
+      "nav": {
+        "home": "होम",
+        "schemes": "योजनाएं",
+        "eligibility": "पात्रता",
+        "feedback": "सहायता एवं प्रतिक्रिया",
+        "login": "लॉगिन",
+        "logout": "लॉगआउट"
+      },
+      
+      "hero": {
+        "title": "नागरिकों को सशक्त बनाना, प्रगति को सक्षम करना",
+        "subtitle": "भारत भर में सरकारी योजनाओं को खोजने, समझने और आवेदन करने के लिए आपका एकमात्र पोर्टल।",
+        "exploreSchemes": "योजनाएं देखें",
+        "checkEligibility": "पात्रता जांचें",
+        "exploreByCategory": "श्रेणी के अनुसार योजनाएं देखें",
+        "scrollToExplore": "एक्सप्लोर करने के लिए स्क्रॉल करें"
+      },
+      
+      "categories": {
+        "education": "शिक्षा",
+        "health": "स्वास्थ्य",
+        "agriculture": "कृषि",
+        "business": "व्यापार",
+        "housing": "आवास",
+        "skills": "कौशल",
+        "women": "महिला एवं बाल",
+        "employment": "रोजगार"
+      },
+      
+      "categoryDescriptions": {
+        "education": "छात्रवृत्ति और शिक्षा",
+        "health": "चिकित्सा और बीमा",
+        "agriculture": "खेती और ग्रामीण",
+        "women": "सशक्तिकरण कार्यक्रम",
+        "housing": "सस्ते घर",
+        "employment": "नौकरी और कौशल"
+      },
+      
+      "search": {
+        "title": "अपने लिए सही योजना खोजें",
+        "subtitle": "सभी श्रेणियों में 500+ सरकारी योजनाओं में से खोजें",
+        "placeholder": "योजनाएं, लाभ, पात्रता खोजें...",
+        "button": "खोजें",
+        "browseByCategory": "श्रेणी के अनुसार ब्राउज़ करें"
+      },
+      
+      "featured": {
+        "title": "लोकप्रिय योजनाएं",
+        "subtitle": "सबसे अधिक एक्सेस की गई सरकारी पहल",
+        "viewAll": "सभी देखें",
+        "viewDetails": "विवरण देखें"
+      },
+      
+      "personalised": {
+        "badge": "आपके लिए व्यक्तिगत",
+        "title": "अपनी प्रोफ़ाइल के अनुसार योजनाएं प्राप्त करें",
+        "subtitle": "अपनी उम्र, आय, व्यवसाय और राज्य के बारे में कुछ सरल प्रश्नों के उत्तर दें। हम आपको तुरंत सभी पात्र योजनाएं दिखाएंगे।",
+        "button": "अभी अपनी पात्रता जांचें"
+      },
+      
+      "footer": {
+        "description": "हर भारतीय नागरिक को सरकारी योजनाओं और सेवाओं तक आसान पहुंच प्रदान करना।",
+        "quickLinks": "त्वरित लिंक",
+        "allSchemes": "सभी योजनाएं",
+        "checkEligibility": "पात्रता जांचें",
+        "applyOnline": "ऑनलाइन आवेदन करें",
+        "trackApplication": "आवेदन ट्रैक करें",
+        "faqs": "अक्सर पूछे जाने वाले प्रश्न",
+        "helpdesk": "हेल्पडेस्क",
+        "tollFree": "1800-XXX-XXXX (टोल फ्री)",
+        "email": "help@jansahayak.in",
+        "address": "टीम जनसहायक, भारत",
+        "feedback": "प्रतिक्रिया",
+        "yourEmail": "आपका ईमेल",
+        "followUs": "हमें फॉलो करें",
+        "copyright": "© 2024 जनसहायक। नागरिक सशक्तिकरण के लिए एक हैकाथॉन परियोजना।",
+        "privacyPolicy": "गोपनीयता नीति",
+        "termsOfService": "सेवा की शर्तें",
+        "accessibility": "सुलभता"
+      },
+      
+      "schemes": {
+        "pageTitle": "सरकारी योजनाएं ब्राउज़ करें",
+        "searchPlaceholder": "योजनाएं खोजें...",
+        "all": "सभी",
+        "benefits": "लाभ",
+        "noSchemesFound": "कोई योजना नहीं मिली",
+        "tryAdjusting": "अपनी खोज या फ़िल्टर समायोजित करने का प्रयास करें"
+      },
+      
+      "schemeDetails": {
+        "backToSchemes": "सभी योजनाओं पर वापस जाएं",
+        "applyNow": "अभी आवेदन करें",
+        "overview": "अवलोकन",
+        "benefits": "लाभ",
+        "eligibility": "पात्रता",
+        "documentsRequired": "आवश्यक दस्तावेज़",
+        "howToApply": "आवेदन कैसे करें",
+        "proceedToApply": "आवेदन करने के लिए आगे बढ़ें",
+        "schemeNotFound": "योजना नहीं मिली"
+      },
+      
+      "eligibility": {
+        "pageTitle": "अपनी पात्रता जांचें",
+        "pageSubtitle": "आपके लिए उपयुक्त योजनाएं खोजने के लिए कुछ प्रश्नों के उत्तर दें।",
+        "basicDetails": "मूल विवरण",
+        "age": "आयु",
+        "enterAge": "अपनी आयु दर्ज करें",
+        "gender": "लिंग",
+        "selectGender": "लिंग चुनें",
+        "male": "पुरुष",
+        "female": "महिला",
+        "other": "अन्य",
+        "economicStatus": "आर्थिक स्थिति",
+        "annualIncome": "वार्षिक पारिवारिक आय",
+        "selectIncome": "आय सीमा चुनें",
+        "below2_5Lakh": "₹2.5 लाख से कम",
+        "2_5To8Lakh": "₹2.5 लाख - ₹8 लाख",
+        "above8Lakh": "₹8 लाख से अधिक",
+        "socialCategory": "सामाजिक श्रेणी",
+        "selectCategory": "श्रेणी चुनें",
+        "general": "सामान्य",
+        "obc": "ओबीसी",
+        "sc": "अनुसूचित जाति",
+        "st": "अनुसूचित जनजाति",
+        "occupationMore": "व्यवसाय और अन्य",
+        "occupation": "व्यवसाय",
+        "selectOccupation": "व्यवसाय चुनें",
+        "student": "छात्र",
+        "farmer": "किसान",
+        "unemployed": "बेरोजगार",
+        "employedPrivate": "नियोजित (निजी)",
+        "govtEmployee": "सरकारी कर्मचारी",
+        "selfEmployed": "स्व-रोजगार",
+        "disclaimer": "\"योजनाएं खोजें\" पर क्लिक करके, आप सहमत हैं कि प्रदान की गई जानकारी अनुमान उद्देश्यों के लिए सटीक है।",
+        "back": "वापस",
+        "next": "अगला",
+        "findSchemes": "पात्र योजनाएं खोजें"
+      },
+      
+      "login": {
+        "welcomeBack": "वापसी पर स्वागत है",
+        "createAccount": "खाता बनाएं",
+        "accessSchemes": "आपके लिए अनुकूलित योजनाओं तक पहुंचें",
+        "fullName": "पूरा नाम",
+        "mobileNumber": "मोबाइल नंबर",
+        "password": "पासवर्ड",
+        "loginButton": "लॉगिन",
+        "registerButton": "पंजीकरण करें",
+        "alreadyHaveAccount": "पहले से खाता है? लॉगिन करें",
+        "newToJansahayak": "जनसहायक में नए हैं? पंजीकरण करें"
+      },
+      
+      "footerComponent": {
+        "description": "हर नागरिक के लिए सरकारी सेवाओं तक पहुंच को सरल बनाना। एक योजना से भारत को सशक्त बनाना।",
+        "quickLinks": "त्वरित लिंक",
+        "home": "होम",
+        "browseSchemes": "योजनाएं ब्राउज़ करें",
+        "checkEligibility": "पात्रता जांचें",
+        "contactUs": "संपर्क करें",
+        "contactSupport": "सहायता संपर्क",
+        "tollFree": "1800-XXX-XXXX (टोल फ्री)",
+        "timing": "सोम - शनि: सुबह 9:00 - शाम 6:00",
+        "holidays": "सरकारी छुट्टी: बंद",
+        "feedback": "प्रतिक्रिया",
+        "emailPlaceholder": "आपका ईमेल (वैकल्पिक)",
+        "suggestionPlaceholder": "आपका सुझाव...",
+        "thanksFeedback": "आपकी प्रतिक्रिया के लिए धन्यवाद!",
+        "copyright": "© 2024 जनसहायक। नागरिक सशक्तिकरण के लिए एक हैकाथॉन परियोजना।"
+      }
+    },
+    
+    "bn": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "জনসহায়ক",
+      "tagline": "নাগরিক সেবা প্ল্যাটফর্ম",
+      
+      "nav": {
+        "home": "হোম",
+        "schemes": "প্রকল্প",
+        "eligibility": "যোগ্যতা",
+        "feedback": "সাহায্য ও প্রতিক্রিয়া",
+        "login": "লগইন",
+        "logout": "লগআউট"
+      },
+      
+      "hero": {
+        "title": "নাগরিকদের ক্ষমতায়ন, অগ্রগতি সক্ষম করা",
+        "subtitle": "ভারত জুড়ে সরকারি প্রকল্প আবিষ্কার, বোঝা এবং আবেদন করার জন্য আপনার একমাত্র পোর্টাল।",
+        "exploreSchemes": "প্রকল্প দেখুন",
+        "checkEligibility": "যোগ্যতা পরীক্ষা করুন",
+        "exploreByCategory": "বিভাগ অনুসারে প্রকল্প দেখুন",
+        "scrollToExplore": "অন্বেষণ করতে স্ক্রল করুন"
+      },
+      
+      "categories": {
+        "education": "শিক্ষা",
+        "health": "স্বাস্থ্য",
+        "agriculture": "কৃষি",
+        "business": "ব্যবসা",
+        "housing": "আবাসন",
+        "skills": "দক্ষতা",
+        "women": "নারী ও শিশু",
+        "employment": "কর্মসংস্থান"
+      },
+      
+      "categoryDescriptions": {
+        "education": "বৃত্তি ও শিক্ষা",
+        "health": "চিকিৎসা ও বীমা",
+        "agriculture": "কৃষি ও গ্রামীণ",
+        "women": "ক্ষমতায়ন কর্মসূচি",
+        "housing": "সাশ্রয়ী বাড়ি",
+        "employment": "চাকরি ও দক্ষতা"
+      },
+      
+      "search": {
+        "title": "আপনার জন্য সঠিক প্রকল্প খুঁজুন",
+        "subtitle": "সব বিভাগে ৫০০+ সরকারি প্রকল্প থেকে খুঁজুন",
+        "placeholder": "প্রকল্প, সুবিধা, যোগ্যতা খুঁজুন...",
+        "button": "খুঁজুন",
+        "browseByCategory": "বিভাগ অনুসারে ব্রাউজ করুন"
+      },
+      
+      "featured": {
+        "title": "জনপ্রিয় প্রকল্প",
+        "subtitle": "সবচেয়ে বেশি অ্যাক্সেস করা সরকারি উদ্যোগ",
+        "viewAll": "সব দেখুন",
+        "viewDetails": "বিবরণ দেখুন"
+      },
+      
+      "personalised": {
+        "badge": "আপনার জন্য ব্যক্তিগতকৃত",
+        "title": "আপনার প্রোফাইল অনুযায়ী প্রকল্প পান",
+        "subtitle": "আপনার বয়স, আয়, পেশা এবং রাজ্য সম্পর্কে কয়েকটি সহজ প্রশ্নের উত্তর দিন। আমরা আপনাকে তাৎক্ষণিকভাবে সমস্ত যোগ্য প্রকল্প দেখাব।",
+        "button": "এখনই আপনার যোগ্যতা পরীক্ষা করুন"
+      },
+      
+      "footer": {
+        "description": "প্রতিটি ভারতীয় নাগরিককে সহজে সরকারি প্রকল্প ও সেবা অ্যাক্সেস করতে সক্ষম করা।",
+        "quickLinks": "দ্রুত লিঙ্ক",
+        "allSchemes": "সব প্রকল্প",
+        "checkEligibility": "যোগ্যতা পরীক্ষা করুন",
+        "applyOnline": "অনলাইনে আবেদন করুন",
+        "trackApplication": "আবেদন ট্র্যাক করুন",
+        "faqs": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
+        "helpdesk": "হেল্পডেস্ক",
+        "tollFree": "1800-XXX-XXXX (টোল ফ্রি)",
+        "email": "help@jansahayak.in",
+        "address": "টিম জনসহায়ক, ভারত",
+        "feedback": "প্রতিক্রিয়া",
+        "yourEmail": "আপনার ইমেল",
+        "followUs": "আমাদের অনুসরণ করুন",
+        "copyright": "© ২০২৪ জনসহায়ক। নাগরিক ক্ষমতায়নের জন্য একটি হ্যাকাথন প্রকল্প।",
+        "privacyPolicy": "গোপনীয়তা নীতি",
+        "termsOfService": "সেবার শর্তাবলী",
+        "accessibility": "অ্যাক্সেসযোগ্যতা"
+      },
+      
+      "schemes": {
+        "pageTitle": "সরকারি প্রকল্প ব্রাউজ করুন",
+        "searchPlaceholder": "প্রকল্প খুঁজুন...",
+        "all": "সব",
+        "benefits": "সুবিধা",
+        "noSchemesFound": "কোন প্রকল্প পাওয়া যায়নি",
+        "tryAdjusting": "আপনার অনুসন্ধান বা ফিল্টার সামঞ্জস্য করার চেষ্টা করুন"
+      },
+      
+      "schemeDetails": {
+        "backToSchemes": "সব প্রকল্পে ফিরে যান",
+        "applyNow": "এখনই আবেদন করুন",
+        "overview": "সারাংশ",
+        "benefits": "সুবিধা",
+        "eligibility": "যোগ্যতা",
+        "documentsRequired": "প্রয়োজনীয় নথি",
+        "howToApply": "কিভাবে আবেদন করবেন",
+        "proceedToApply": "আবেদন করতে এগিয়ে যান",
+        "schemeNotFound": "প্রকল্প পাওয়া যায়নি"
+      },
+      
+      "eligibility": {
+        "pageTitle": "আপনার যোগ্যতা পরীক্ষা করুন",
+        "pageSubtitle": "আপনার জন্য উপযুক্ত প্রকল্প খুঁজতে কয়েকটি প্রশ্নের উত্তর দিন।",
+        "basicDetails": "মৌলিক বিবরণ",
+        "age": "বয়স",
+        "enterAge": "আপনার বয়স লিখুন",
+        "gender": "লিঙ্গ",
+        "selectGender": "লিঙ্গ নির্বাচন করুন",
+        "male": "পুরুষ",
+        "female": "মহিলা",
+        "other": "অন্যান্য",
+        "economicStatus": "অর্থনৈতিক অবস্থা",
+        "annualIncome": "বার্ষিক পারিবারিক আয়",
+        "selectIncome": "আয়ের সীমা নির্বাচন করুন",
+        "below2_5Lakh": "₹২.৫ লাখের নিচে",
+        "2_5To8Lakh": "₹২.৫ লাখ - ₹৮ লাখ",
+        "above8Lakh": "₹৮ লাখের উপরে",
+        "socialCategory": "সামাজিক বিভাগ",
+        "selectCategory": "বিভাগ নির্বাচন করুন",
+        "general": "সাধারণ",
+        "obc": "ওবিসি",
+        "sc": "তপশিলি জাতি",
+        "st": "তপশিলি উপজাতি",
+        "occupationMore": "পেশা ও অন্যান্য",
+        "occupation": "পেশা",
+        "selectOccupation": "পেশা নির্বাচন করুন",
+        "student": "ছাত্র",
+        "farmer": "কৃষক",
+        "unemployed": "বেকার",
+        "employedPrivate": "চাকরিজীবী (বেসরকারি)",
+        "govtEmployee": "সরকারি কর্মচারী",
+        "selfEmployed": "স্ব-কর্মসংস্থান",
+        "disclaimer": "\"প্রকল্প খুঁজুন\" ক্লিক করে, আপনি সম্মত হচ্ছেন যে প্রদত্ত তথ্য অনুমানের উদ্দেশ্যে সঠিক।",
+        "back": "পিছনে",
+        "next": "পরবর্তী",
+        "findSchemes": "যোগ্য প্রকল্প খুঁজুন"
+      },
+      
+      "login": {
+        "welcomeBack": "স্বাগতম",
+        "createAccount": "অ্যাকাউন্ট তৈরি করুন",
+        "accessSchemes": "আপনার জন্য উপযুক্ত প্রকল্প অ্যাক্সেস করুন",
+        "fullName": "পুরো নাম",
+        "mobileNumber": "মোবাইল নম্বর",
+        "password": "পাসওয়ার্ড",
+        "loginButton": "লগইন",
+        "registerButton": "নিবন্ধন করুন",
+        "alreadyHaveAccount": "ইতিমধ্যে অ্যাকাউন্ট আছে? লগইন করুন",
+        "newToJansahayak": "জনসহায়কে নতুন? নিবন্ধন করুন"
+      },
+      
+      "footerComponent": {
+        "description": "প্রতিটি নাগরিকের জন্য সরকারি সেবা অ্যাক্সেস সহজ করা। একটি প্রকল্প দিয়ে ভারতকে ক্ষমতায়ন করা।",
+        "quickLinks": "দ্রুত লিঙ্ক",
+        "home": "হোম",
+        "browseSchemes": "প্রকল্প ব্রাউজ করুন",
+        "checkEligibility": "যোগ্যতা পরীক্ষা করুন",
+        "contactUs": "যোগাযোগ করুন",
+        "contactSupport": "সাপোর্টে যোগাযোগ করুন",
+        "tollFree": "1800-XXX-XXXX (টোল ফ্রি)",
+        "timing": "সোম - শনি: সকাল ৯:০০ - সন্ধ্যা ৬:০০",
+        "holidays": "সরকারি ছুটি: বন্ধ",
+        "feedback": "প্রতিক্রিয়া",
+        "emailPlaceholder": "আপনার ইমেল (ঐচ্ছিক)",
+        "suggestionPlaceholder": "আপনার পরামর্শ...",
+        "thanksFeedback": "আপনার প্রতিক্রিয়ার জন্য ধন্যবাদ!",
+        "copyright": "© ২০২৪ জনসহায়ক। নাগরিক ক্ষমতায়নের জন্য একটি হ্যাকাথন প্রকল্প।"
+      }
+    },
+    
+    "te": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "జనసహాయక్",
+      "tagline": "పౌర సేవల వేదిక",
+      
+      "nav": {
+        "home": "హోమ్",
+        "schemes": "పథకాలు",
+        "eligibility": "అర్హత",
+        "feedback": "సహాయం & అభిప్రాయం",
+        "login": "లాగిన్",
+        "logout": "లాగ్అవుట్"
+      },
+      
+      "hero": {
+        "title": "పౌరులను శక్తివంతం చేయడం, పురోగతిని సాధ్యం చేయడం",
+        "subtitle": "భారతదేశంలో ప్రభుత్వ పథకాలను కనుగొనడానికి, అర్థం చేసుకోవడానికి మరియు దరఖాస్తు చేయడానికి మీ ఒకే పోర్టల్.",
+        "exploreSchemes": "పథకాలు చూడండి",
+        "checkEligibility": "అర్హత తనిఖీ చేయండి",
+        "exploreByCategory": "వర్గం ప్రకారం పథకాలు చూడండి",
+        "scrollToExplore": "అన్వేషించడానికి స్క్రోల్ చేయండి"
+      },
+      
+      "categories": {
+        "education": "విద్య",
+        "health": "ఆరోగ్యం",
+        "agriculture": "వ్యవసాయం",
+        "business": "వ్యాపారం",
+        "housing": "గృహం",
+        "skills": "నైపుణ్యాలు",
+        "women": "మహిళలు & పిల్లలు",
+        "employment": "ఉపాధి"
+      },
+      
+      "search": {
+        "title": "మీ కోసం సరైన పథకాన్ని కనుగొనండి",
+        "subtitle": "అన్ని వర్గాలలో 500+ ప్రభుత్వ పథకాల నుండి వెతకండి",
+        "placeholder": "పథకాలు, ప్రయోజనాలు, అర్హత వెతకండి...",
+        "button": "వెతకండి",
+        "browseByCategory": "వర్గం ప్రకారం బ్రౌజ్ చేయండి"
+      },
+      
+      "featured": {
+        "title": "ప్రసిద్ధ పథకాలు",
+        "subtitle": "అత్యధికంగా యాక్సెస్ చేయబడిన ప్రభుత్వ కార్యక్రమాలు",
+        "viewAll": "అన్నీ చూడండి",
+        "viewDetails": "వివరాలు చూడండి"
+      },
+      
+      "personalised": {
+        "badge": "మీ కోసం వ్యక్తిగతీకరించబడింది",
+        "title": "మీ ప్రొఫైల్ ప్రకారం పథకాలు పొందండి",
+        "subtitle": "మీ వయస్సు, ఆదాయం, వృత్తి మరియు రాష్ట్రం గురించి కొన్ని సాధారణ ప్రశ్నలకు సమాధానం ఇవ్వండి. మేము మీకు అర్హమైన అన్ని పథకాలను తక్షణమే చూపిస్తాము.",
+        "button": "ఇప్పుడే మీ అర్హత తనిఖీ చేయండి"
+      },
+      
+      "footer": {
+        "quickLinks": "త్వరిత లింకులు",
+        "helpdesk": "హెల్ప్‌డెస్క్",
+        "feedback": "అభిప్రాయం",
+        "followUs": "మమ్మల్ని అనుసరించండి"
+      },
+      
+      "eligibility": {
+        "pageTitle": "మీ అర్హతను తనిఖీ చేయండి",
+        "pageSubtitle": "మీ కోసం తగిన పథకాలను కనుగొనడానికి కొన్ని ప్రశ్నలకు సమాధానం ఇవ్వండి.",
+        "basicDetails": "ప్రాథమిక వివరాలు",
+        "age": "వయస్సు",
+        "gender": "లింగం",
+        "male": "పురుషుడు",
+        "female": "స్త్రీ",
+        "other": "ఇతర",
+        "back": "వెనుకకు",
+        "next": "తదుపరి",
+        "findSchemes": "అర్హమైన పథకాలను కనుగొనండి"
+      },
+      
+      "login": {
+        "welcomeBack": "తిరిగి స్వాగతం",
+        "createAccount": "ఖాతా సృష్టించండి",
+        "loginButton": "లాగిన్",
+        "registerButton": "నమోదు"
+      }
+    },
+    
+    "mr": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "जनसहाय्यक",
+      "tagline": "नागरिक सेवा मंच",
+      
+      "nav": {
+        "home": "मुख्यपृष्ठ",
+        "schemes": "योजना",
+        "eligibility": "पात्रता",
+        "feedback": "मदत आणि अभिप्राय",
+        "login": "लॉगिन",
+        "logout": "लॉगआउट"
+      },
+      
+      "hero": {
+        "title": "नागरिकांना सशक्त करणे, प्रगती सक्षम करणे",
+        "subtitle": "भारतातील सरकारी योजना शोधण्यासाठी, समजून घेण्यासाठी आणि अर्ज करण्यासाठी आपले एकमेव पोर्टल.",
+        "exploreSchemes": "योजना पहा",
+        "checkEligibility": "पात्रता तपासा",
+        "exploreByCategory": "श्रेणीनुसार योजना पहा",
+        "scrollToExplore": "एक्सप्लोर करण्यासाठी स्क्रोल करा"
+      },
+      
+      "categories": {
+        "education": "शिक्षण",
+        "health": "आरोग्य",
+        "agriculture": "शेती",
+        "business": "व्यवसाय",
+        "housing": "निवास",
+        "skills": "कौशल्य",
+        "women": "महिला आणि बालक",
+        "employment": "रोजगार"
+      },
+      
+      "search": {
+        "title": "आपल्यासाठी योग्य योजना शोधा",
+        "subtitle": "सर्व श्रेणींमध्ये 500+ सरकारी योजनांमधून शोधा",
+        "placeholder": "योजना, फायदे, पात्रता शोधा...",
+        "button": "शोधा",
+        "browseByCategory": "श्रेणीनुसार ब्राउझ करा"
+      },
+      
+      "featured": {
+        "title": "लोकप्रिय योजना",
+        "subtitle": "सर्वाधिक प्रवेश केलेले सरकारी उपक्रम",
+        "viewAll": "सर्व पहा",
+        "viewDetails": "तपशील पहा"
+      },
+      
+      "personalised": {
+        "badge": "आपल्यासाठी वैयक्तिकृत",
+        "title": "आपल्या प्रोफाइलनुसार योजना मिळवा",
+        "subtitle": "आपल्या वय, उत्पन्न, व्यवसाय आणि राज्याबद्दल काही सोप्या प्रश्नांची उत्तरे द्या. आम्ही आपल्याला पात्र असलेल्या सर्व योजना त्वरित दाखवू.",
+        "button": "आत्ता आपली पात्रता तपासा"
+      },
+      
+      "eligibility": {
+        "pageTitle": "आपली पात्रता तपासा",
+        "basicDetails": "मूलभूत तपशील",
+        "age": "वय",
+        "gender": "लिंग",
+        "male": "पुरुष",
+        "female": "स्त्री",
+        "other": "इतर",
+        "back": "मागे",
+        "next": "पुढे",
+        "findSchemes": "पात्र योजना शोधा"
+      },
+      
+      "login": {
+        "welcomeBack": "पुन्हा स्वागत आहे",
+        "createAccount": "खाते तयार करा",
+        "loginButton": "लॉगिन",
+        "registerButton": "नोंदणी करा"
+      }
+    },
+    
+    "ta": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "ஜனசஹாயக்",
+      "tagline": "குடிமக்கள் சேவை தளம்",
+      
+      "nav": {
+        "home": "முகப்பு",
+        "schemes": "திட்டங்கள்",
+        "eligibility": "தகுதி",
+        "feedback": "உதவி & கருத்து",
+        "login": "உள்நுழைவு",
+        "logout": "வெளியேறு"
+      },
+      
+      "hero": {
+        "title": "குடிமக்களை மேம்படுத்துதல், முன்னேற்றத்தை சாத்தியமாக்குதல்",
+        "subtitle": "இந்தியா முழுவதும் அரசு திட்டங்களைக் கண்டறிய, புரிந்துகொள்ள மற்றும் விண்ணப்பிக்க உங்கள் ஒரே வாயில்.",
+        "exploreSchemes": "திட்டங்களை ஆராயுங்கள்",
+        "checkEligibility": "தகுதியை சரிபார்க்கவும்",
+        "exploreByCategory": "வகை வாரியாக திட்டங்களை ஆராயுங்கள்",
+        "scrollToExplore": "ஆராய ஸ்க்ரோல் செய்யவும்"
+      },
+      
+      "categories": {
+        "education": "கல்வி",
+        "health": "சுகாதாரம்",
+        "agriculture": "வேளாண்மை",
+        "business": "வணிகம்",
+        "housing": "வீட்டுவசதி",
+        "skills": "திறன்கள்",
+        "women": "பெண்கள் & குழந்தைகள்",
+        "employment": "வேலைவாய்ப்பு"
+      },
+      
+      "search": {
+        "title": "உங்களுக்கான சரியான திட்டத்தைக் கண்டறியுங்கள்",
+        "subtitle": "அனைத்து வகைகளிலும் 500+ அரசு திட்டங்களில் தேடுங்கள்",
+        "placeholder": "திட்டங்கள், நன்மைகள், தகுதி தேடுங்கள்...",
+        "button": "தேடு",
+        "browseByCategory": "வகை வாரியாக உலாவுக"
+      },
+      
+      "eligibility": {
+        "pageTitle": "உங்கள் தகுதியை சரிபார்க்கவும்",
+        "basicDetails": "அடிப்படை விவரங்கள்",
+        "age": "வயது",
+        "gender": "பாலினம்",
+        "male": "ஆண்",
+        "female": "பெண்",
+        "other": "மற்றவை",
+        "back": "பின்",
+        "next": "அடுத்து",
+        "findSchemes": "தகுதியான திட்டங்களைக் கண்டறியுங்கள்"
+      },
+      
+      "login": {
+        "welcomeBack": "மீண்டும் வருக",
+        "createAccount": "கணக்கை உருவாக்கு",
+        "loginButton": "உள்நுழைவு",
+        "registerButton": "பதிவு செய்யுங்கள்"
+      }
+    },
+    
+    "gu": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "જનસહાયક",
+      "tagline": "નાગરિક સેવા મંચ",
+      
+      "nav": {
+        "home": "હોમ",
+        "schemes": "યોજનાઓ",
+        "eligibility": "પાત્રતા",
+        "feedback": "મદદ અને પ્રતિસાદ",
+        "login": "લૉગિન",
+        "logout": "લૉગઆઉટ"
+      },
+      
+      "hero": {
+        "title": "નાગરિકોને સશક્ત બનાવવા, પ્રગતિને સક્ષમ કરવી",
+        "subtitle": "ભારતભરમાં સરકારી યોજનાઓ શોધવા, સમજવા અને અરજી કરવા માટે તમારું એકમાત્ર પોર્ટલ.",
+        "exploreSchemes": "યોજનાઓ જુઓ",
+        "checkEligibility": "પાત્રતા તપાસો",
+        "exploreByCategory": "શ્રેણી પ્રમાણે યોજનાઓ જુઓ",
+        "scrollToExplore": "અન્વેષણ કરવા સ્ક્રોલ કરો"
+      },
+      
+      "categories": {
+        "education": "શિક્ષણ",
+        "health": "આરોગ્ય",
+        "agriculture": "ખેતી",
+        "business": "વ્યાપાર",
+        "housing": "આવાસ",
+        "skills": "કૌશલ્ય",
+        "women": "મહિલા અને બાળ",
+        "employment": "રોજગાર"
+      },
+      
+      "eligibility": {
+        "pageTitle": "તમારી પાત્રતા તપાસો",
+        "basicDetails": "મૂળભૂત વિગતો",
+        "age": "ઉંમર",
+        "gender": "લિંગ",
+        "male": "પુરુષ",
+        "female": "સ્ત્રી",
+        "other": "અન્ય",
+        "back": "પાછા",
+        "next": "આગળ",
+        "findSchemes": "પાત્ર યોજનાઓ શોધો"
+      }
+    },
+    
+    "kn": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "ಜನಸಹಾಯಕ",
+      "tagline": "ನಾಗರಿಕ ಸೇವಾ ವೇದಿಕೆ",
+      
+      "nav": {
+        "home": "ಮುಖಪುಟ",
+        "schemes": "ಯೋಜನೆಗಳು",
+        "eligibility": "ಅರ್ಹತೆ",
+        "feedback": "ಸಹಾಯ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆ",
+        "login": "ಲಾಗಿನ್",
+        "logout": "ಲಾಗ್ಔಟ್"
+      },
+      
+      "hero": {
+        "title": "ನಾಗರಿಕರನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸುವುದು, ಪ್ರಗತಿಯನ್ನು ಸಾಧ್ಯವಾಗಿಸುವುದು",
+        "subtitle": "ಭಾರತಾದ್ಯಂತ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳನ್ನು ಕಂಡುಹಿಡಿಯಲು, ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ನಿಮ್ಮ ಏಕೈಕ ಪೋರ್ಟಲ್.",
+        "exploreSchemes": "ಯೋಜನೆಗಳನ್ನು ನೋಡಿ",
+        "checkEligibility": "ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ"
+      },
+      
+      "categories": {
+        "education": "ಶಿಕ್ಷಣ",
+        "health": "ಆರೋಗ್ಯ",
+        "agriculture": "ಕೃಷಿ",
+        "housing": "ವಸತಿ",
+        "employment": "ಉದ್ಯೋಗ"
+      }
+    },
+    
+    "ml": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "ജനസഹായക്",
+      "tagline": "പൗര സേവന പ്ലാറ്റ്‌ഫോം",
+      
+      "nav": {
+        "home": "ഹോം",
+        "schemes": "പദ്ധതികൾ",
+        "eligibility": "യോഗ്യത",
+        "feedback": "സഹായവും പ്രതികരണവും",
+        "login": "ലോഗിൻ",
+        "logout": "ലോഗൗട്ട്"
+      },
+      
+      "hero": {
+        "title": "പൗരന്മാരെ ശാക്തീകരിക്കുന്നു, പുരോഗതി സാധ്യമാക്കുന്നു",
+        "subtitle": "ഇന്ത്യയിലുടനീളം സർക്കാർ പദ്ധതികൾ കണ്ടെത്താനും മനസ്സിലാക്കാനും അപേക്ഷിക്കാനുമുള്ള നിങ്ങളുടെ ഏക പോർട്ടൽ.",
+        "exploreSchemes": "പദ്ധതികൾ കാണുക",
+        "checkEligibility": "യോഗ്യത പരിശോധിക്കുക"
+      },
+      
+      "categories": {
+        "education": "വിദ്യാഭ്യാസം",
+        "health": "ആരോഗ്യം",
+        "agriculture": "കൃഷി",
+        "housing": "ഭവനം",
+        "employment": "തൊഴിൽ"
+      }
+    },
+    
+    "pa": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "ਜਨਸਹਾਇਕ",
+      "tagline": "ਨਾਗਰਿਕ ਸੇਵਾ ਪਲੇਟਫਾਰਮ",
+      
+      "nav": {
+        "home": "ਹੋਮ",
+        "schemes": "ਸਕੀਮਾਂ",
+        "eligibility": "ਯੋਗਤਾ",
+        "feedback": "ਮਦਦ ਅਤੇ ਫੀਡਬੈਕ",
+        "login": "ਲੌਗਇਨ",
+        "logout": "ਲੌਗਆਉਟ"
+      },
+      
+      "hero": {
+        "title": "ਨਾਗਰਿਕਾਂ ਨੂੰ ਸਸ਼ਕਤ ਬਣਾਉਣਾ, ਤਰੱਕੀ ਨੂੰ ਸਮਰੱਥ ਬਣਾਉਣਾ",
+        "subtitle": "ਭਾਰਤ ਭਰ ਵਿੱਚ ਸਰਕਾਰੀ ਸਕੀਮਾਂ ਲੱਭਣ, ਸਮਝਣ ਅਤੇ ਅਰਜ਼ੀ ਦੇਣ ਲਈ ਤੁਹਾਡਾ ਇੱਕਮਾਤਰ ਪੋਰਟਲ।",
+        "exploreSchemes": "ਸਕੀਮਾਂ ਵੇਖੋ",
+        "checkEligibility": "ਯੋਗਤਾ ਜਾਂਚੋ"
+      },
+      
+      "categories": {
+        "education": "ਸਿੱਖਿਆ",
+        "health": "ਸਿਹਤ",
+        "agriculture": "ਖੇਤੀਬਾੜੀ",
+        "housing": "ਰਿਹਾਇਸ਼",
+        "employment": "ਰੁਜ਼ਗਾਰ"
+      }
+    },
+    
+    "or": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "ଜନସହାୟକ",
+      "tagline": "ନାଗରିକ ସେବା ପ୍ଲାଟଫର୍ମ",
+      
+      "nav": {
+        "home": "ହୋମ",
+        "schemes": "ଯୋଜନା",
+        "eligibility": "ଯୋଗ୍ୟତା",
+        "feedback": "ସାହାଯ୍ୟ ଏବଂ ମତାମତ",
+        "login": "ଲଗଇନ",
+        "logout": "ଲଗଆଉଟ"
+      },
+      
+      "hero": {
+        "title": "ନାଗରିକମାନଙ୍କୁ ସଶକ୍ତ କରିବା, ପ୍ରଗତିକୁ ସକ୍ଷମ କରିବା",
+        "subtitle": "ଭାରତରେ ସରକାରୀ ଯୋଜନା ଖୋଜିବା, ବୁଝିବା ଏବଂ ଆବେଦନ କରିବା ପାଇଁ ଆପଣଙ୍କର ଏକମାତ୍ର ପୋର୍ଟାଲ।",
+        "exploreSchemes": "ଯୋଜନା ଦେଖନ୍ତୁ",
+        "checkEligibility": "ଯୋଗ୍ୟତା ଯାଞ୍ଚ କରନ୍ତୁ"
+      },
+      
+      "categories": {
+        "education": "ଶିକ୍ଷା",
+        "health": "ସ୍ୱାସ୍ଥ୍ୟ",
+        "agriculture": "କୃଷି",
+        "housing": "ଆବାସ",
+        "employment": "ନିଯୁକ୍ତି"
+      }
+    },
+    
+    "as": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "জনসহায়ক",
+      "tagline": "নাগৰিক সেৱা মঞ্চ",
+      
+      "nav": {
+        "home": "হোম",
+        "schemes": "আঁচনি",
+        "eligibility": "যোগ্যতা",
+        "feedback": "সহায় আৰু মতামত",
+        "login": "লগইন",
+        "logout": "লগআউট"
+      },
+      
+      "hero": {
+        "title": "নাগৰিকসকলক শক্তিশালী কৰা, প্ৰগতি সম্ভৱ কৰা",
+        "subtitle": "সমগ্ৰ ভাৰতত চৰকাৰী আঁচনি বিচাৰি উলিওৱা, বুজা আৰু আবেদন কৰাৰ বাবে আপোনাৰ একমাত্ৰ পৰ্টেল।",
+        "exploreSchemes": "আঁচনি চাওক",
+        "checkEligibility": "যোগ্যতা পৰীক্ষা কৰক"
+      },
+      
+      "categories": {
+        "education": "শিক্ষা",
+        "health": "স্বাস্থ্য",
+        "agriculture": "কৃষি",
+        "housing": "গৃহ",
+        "employment": "নিযুক্তি"
+      }
+    },
+    
+    "ur": {
+      "siteName": "JANSAHAYAK",
+      "siteNameHindi": "جن سہائک",
+      "tagline": "شہری خدمات پلیٹ فارم",
+      
+      "nav": {
+        "home": "ہوم",
+        "schemes": "اسکیمیں",
+        "eligibility": "اہلیت",
+        "feedback": "مدد اور رائے",
+        "login": "لاگ ان",
+        "logout": "لاگ آؤٹ"
+      },
+      
+      "hero": {
+        "title": "شہریوں کو بااختیار بنانا، ترقی کو ممکن بنانا",
+        "subtitle": "پورے بھارت میں سرکاری اسکیموں کو تلاش کرنے، سمجھنے اور درخواست دینے کے لیے آپ کا واحد پورٹل۔",
+        "exploreSchemes": "اسکیمیں دیکھیں",
+        "checkEligibility": "اہلیت چیک کریں"
+      },
+      
+      "categories": {
+        "education": "تعلیم",
+        "health": "صحت",
+        "agriculture": "زراعت",
+        "housing": "رہائش",
+        "employment": "روزگار"
+      }
+    }
+  }
+}
